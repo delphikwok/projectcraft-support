@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Craft — Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0d111b; --card:#171c2b; --line:#2e3649; --text:#e7eaf3; --muted:#a8b0c4; --accent:#8ea2ff; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif; line-height:1.75; }
+    main { max-width:900px; margin:0 auto; padding:48px 22px 64px; }
+    h1 { margin:0 0 6px; font-size:30px; letter-spacing:-0.4px; }
+    .sub { color:var(--muted); font-size:14px; margin-bottom:24px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; margin:16px 0; }
+    h2 { margin:0 0 12px; font-size:20px; }
+    h3 { margin:22px 0 8px; font-size:16px; color:#f2f4fa; }
+    p, li { color:var(--text); }
+    .muted { color:var(--muted); font-size:14px; }
+    a { color:var(--accent); }
+    ul { margin:8px 0 0; padding-left:22px; }
+    li { margin:5px 0; }
+    .lang { color:var(--accent); font-weight:700; }
+    footer { margin-top:30px; color:var(--muted); font-size:13px; text-align:center; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Project Craft Privacy Policy</h1>
+  <div class="sub">隱私政策 · Effective date / 生效日期：2026-12-27</div>
+
+  <section class="card" lang="zh-Hant">
+    <div class="lang">繁體中文</div>
+    <h2>1. 簡介</h2>
+    <p>本隱私政策說明 Project Craft（以下簡稱「本應用程式」）如何收集、使用、儲存及保護你的資料。本應用程式由 Delphi Kwok（以下簡稱「我們」）提供。使用本應用程式即表示你同意本政策所述做法。</p>
+    <p><strong>聯絡電郵：</strong><a href="mailto:delphikwok@msn.com">delphikwok@msn.com</a></p>
+
+    <h2>2. 我們收集的資料</h2>
+    <ul>
+      <li><strong>帳號資料：</strong>電郵地址、顯示名稱、系統角色、公司存取權限、介面語言偏好及密碼／帳號狀態。密碼由 Supabase Auth 安全處理，我們不會以明文保存密碼。</li>
+      <li><strong>公司及業務資料：</strong>你輸入的公司資料（名稱、Prefix、貨幣、電話、地址、銀行戶口、常用條款、公司蓋章）、項目、報價單、發票、客戶／聯絡人資料及相關文件內容。</li>
+      <li><strong>簽名資料：</strong>你儲存或於發佈文件時使用的手寫簽名或簽名圖片。</li>
+      <li><strong>單據資料：</strong>你上傳的單據檔案、系統產生的預覽圖、單據資料（商戶、日期、分類、項目、金額、詳情、其他等）及自動辨識產生的文字／結果。</li>
+      <li><strong>AI API 設定：</strong>你自行設定的 OpenAI 相容、Claude 或 DeepSeek API 名稱、Base URL、模型、API Key、Max Tokens 及 OCR 選項。API Key 只供你的帳號使用，介面會遮蔽顯示。</li>
+      <li><strong>權限及裝置資料：</strong>當你選擇拍攝或從相簿選擇單據時，本應用程式會要求相機或相簿權限；我們只在你的指示下處理你選擇的檔案。</li>
+    </ul>
+
+    <h2>3. 資料用途</h2>
+    <p>我們使用資料以提供及維護本應用程式的功能，包括：帳號登入及批核、公司／項目／文件管理、單據上傳及檢視、PDF 及 Excel 匯出、文件發佈及簽署記錄、單據自動辨識、同步個人設定，以及排除錯誤和提供支援。</p>
+
+    <h2>4. 資料儲存及處理者</h2>
+    <ul>
+      <li><strong>Supabase：</strong>用於帳號驗證（Supabase Auth）及雲端資料庫（PostgreSQL）。資料受 HTTPS 及 Row Level Security 權限控制保護。</li>
+      <li><strong>你的 NAS／單據服務：</strong>單據原檔及預覽會儲存在營運者自行架設的 NAS 單據服務，並以使用者權限控制存取。</li>
+      <li><strong>你自行設定的 AI 服務：</strong>當你使用自動辨識時，單據圖片或 OCR 文字會由你的裝置直接傳送到你選擇的 OpenAI 相容、Claude 或 DeepSeek API。若啟用 DeepSeek OCR API，單據檔案會傳送到 DeepSeek 的官方 OCR 端點。相關資料亦受該服務供應商的隱私政策約束。</li>
+    </ul>
+    <p>我們不會出售你的資料，亦不使用你的資料作廣告追蹤。</p>
+
+    <h2>5. 資料保留及刪除</h2>
+    <p>資料會在你使用帳號期間保留。你可以聯絡支援電郵或公司管理員要求刪除帳號及相關資料；公司老闆或管理員亦可刪除成員帳號，上傳者、公司老闆或管理員可刪除單據。刪除帳號後，相關帳號資料及可刪除的業務資料會按系統權限移除，但法律或備份需要保留的資料可能短暫保留。</p>
+
+    <h2>6. 資料安全</h2>
+    <p>我們使用 HTTPS 傳輸、帳號密碼驗證、角色及公司權限控制，以及資料庫 Row Level Security。你應妥善保管自己的密碼及 API Key，不應向他人披露。</p>
+
+    <h2>7. 你的權利</h2>
+    <p>你可以要求查閱、更正或刪除你的個人資料，或提出與資料處理有關的問題。請透過上述支援電郵聯絡我們。</p>
+
+    <h2>8. 兒童</h2>
+    <p>本應用程式供企業及商業使用者使用，並非針對兒童設計。如你認為兒童向我們提供了個人資料，請聯絡我們刪除。</p>
+
+    <h2>9. 政策更新</h2>
+    <p>我們可能因功能或法規變化更新本政策，更新後會在頁首更新生效日期。重大變更會在應用程式內或透過本頁面通知。</p>
+
+    <h2>10. 聯絡我們</h2>
+    <p>Project Craft · Delphi Kwok<br>電郵：<a href="mailto:delphikwok@msn.com">delphikwok@msn.com</a></p>
+
+    <hr style="border:0;border-top:1px solid var(--line);margin:26px 0">
+
+    <div class="lang" lang="en">English</div>
+    <h2>1. Introduction</h2>
+    <p>This Privacy Policy explains how Project Craft (the “App”) collects, uses, stores, and protects your information. The App is provided by Delphi Kwok (“we”, “us”). By using the App, you agree to this Policy.</p>
+    <p><strong>Contact email:</strong> <a href="mailto:delphikwok@msn.com">delphikwok@msn.com</a></p>
+
+    <h2>2. Information We Collect</h2>
+    <ul>
+      <li><strong>Account information:</strong> email address, display name, role, company access permissions, interface language preference, and account/password status. Passwords are securely managed by Supabase Auth; we do not store passwords in plain text.</li>
+      <li><strong>Company and business data:</strong> company details you enter (name, prefix, currency, phone, address, bank accounts, reusable clauses, company stamp), projects, quotations, invoices, client/contact details, and related document content.</li>
+      <li><strong>Signature data:</strong> handwritten signatures or signature images you save or use to publish documents.</li>
+      <li><strong>Receipt data:</strong> receipt files you upload, generated preview images, receipt metadata (merchant, date, category, items, totals, details, other fields), and text/results produced by auto-recognition.</li>
+      <li><strong>AI API settings:</strong> names, base URLs, models, API keys, max token settings, and OCR options you configure for OpenAI-compatible, Claude, or DeepSeek APIs. API keys are available only to your account and are masked in the interface.</li>
+      <li><strong>Permissions and device data:</strong> when you choose to take a photo or select a receipt from your library, the App requests camera or photo library access; files are processed only at your direction.</li>
+    </ul>
+
+    <h2>3. How We Use Information</h2>
+    <p>We use information to provide and maintain the App, including account sign-in and approval, company/project/document management, receipt upload and viewing, PDF and Excel export, document publishing and signature records, receipt auto-recognition, personal settings sync, troubleshooting, and support.</p>
+
+    <h2>4. Storage and Processors</h2>
+    <ul>
+      <li><strong>Supabase:</strong> used for authentication (Supabase Auth) and cloud database (PostgreSQL), protected with HTTPS and Row Level Security.</li>
+      <li><strong>Operator NAS / receipt service:</strong> receipt originals and previews are stored on the operator’s self-hosted NAS receipt service with user-based access controls.</li>
+      <li><strong>Your AI providers:</strong> when you use auto-recognition, receipt images or OCR text are sent directly from your device to the OpenAI-compatible, Claude, or DeepSeek API you select. If DeepSeek OCR API is enabled, receipt files are sent to DeepSeek’s official OCR endpoint. Such processing is also governed by the provider’s privacy policy.</li>
+    </ul>
+    <p>We do not sell your information and do not use it for advertising tracking.</p>
+
+    <h2>5. Retention and Deletion</h2>
+    <p>Information is retained while your account is in use. You may contact support or your company administrator to request deletion of your account and related data. Company owners or administrators may delete member accounts, and uploaders, company owners, or administrators may delete receipts. After account deletion, account data and deletable business data are removed according to system permissions, though data required for legal or backup purposes may be retained briefly.</p>
+
+    <h2>6. Security</h2>
+    <p>We use HTTPS transport, password authentication, role and company permission controls, and database Row Level Security. Keep your password and API keys confidential.</p>
+
+    <h2>7. Your Rights</h2>
+    <p>You may request access to, correction of, or deletion of your personal information, or ask questions about processing, by contacting support.</p>
+
+    <h2>8. Children</h2>
+    <p>The App is intended for business users and is not directed to children. If you believe a child provided personal information, contact us for deletion.</p>
+
+    <h2>9. Changes</h2>
+    <p>We may update this Policy as features or regulations change; the effective date at the top will be updated. Material changes will be notified in the App or on this page.</p>
+
+    <h2>10. Contact</h2>
+    <p>Project Craft · Delphi Kwok<br>Email: <a href="mailto:delphikwok@msn.com">delphikwok@msn.com</a></p>
+  </section>
+
+  <p style="text-align:center"><a href="index.html">Support / 支援</a></p>
+  <footer>Project Craft by Delphi Kwok · Last updated 2026-12-27</footer>
+</main>
+</body>
+</html>

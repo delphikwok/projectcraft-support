@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Craft — Support</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0d111b; --card:#171c2b; --line:#2e3649; --text:#e7eaf3; --muted:#a8b0c4; --accent:#8ea2ff; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif; line-height:1.7; }
+    main { max-width:860px; margin:0 auto; padding:48px 22px 64px; }
+    header { display:flex; align-items:center; gap:14px; margin-bottom:28px; }
+    .logo { width:48px; height:48px; border-radius:12px; background:linear-gradient(145deg,#25346e,#171c2b); display:grid; place-items:center; font-size:24px; border:1px solid var(--line); }
+    h1 { margin:0; font-size:30px; letter-spacing:-0.4px; }
+    .sub { color:var(--muted); margin-top:2px; font-size:14px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; margin:16px 0; }
+    h2 { margin:0 0 12px; font-size:20px; }
+    h3 { margin:20px 0 8px; font-size:16px; color:#f2f4fa; }
+    p, li { color:var(--text); }
+    .muted { color:var(--muted); font-size:14px; }
+    a { color:var(--accent); }
+    ul { margin:8px 0 0; padding-left:22px; }
+    li { margin:4px 0; }
+    .divider { height:1px; background:var(--line); margin:26px 0; }
+    footer { margin-top:30px; color:var(--muted); font-size:13px; text-align:center; }
+    code { background:#121722; border:1px solid var(--line); padding:2px 6px; border-radius:6px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo">✦</div>
+    <div>
+      <h1>Project Craft</h1>
+      <div class="sub">Support &amp; Help · 支援與說明</div>
+    </div>
+  </header>
+
+  <section class="card" lang="zh-Hant">
+    <h2>需要協助？</h2>
+    <p>Project Craft 是一個多公司項目管理應用程式，用於管理公司、項目、報價單、發票及單據。如果你在使用時遇到問題、發現錯誤，或對功能有建議，歡迎透過電郵聯絡我們。</p>
+    <p><strong>支援電郵：</strong><a href="mailto:delphikwok@msn.com">delphikwok@msn.com</a></p>
+  </section>
+
+  <section class="card" lang="zh-Hant">
+    <h2>常見問題</h2>
+    <h3>如何登入？</h3>
+    <p>首次使用時，管理員會建立帳號並提供登入電郵。首次登入時需要自行設定密碼。你也可以在登入頁提交帳號申請，待管理員批核後便可登入。</p>
+    <h3>為什麼看不到某些公司或文件？</h3>
+    <p>Project Craft 以公司為單位管理權限。你的帳號只可以存取獲授權的公司；如需新增公司權限，請聯絡公司老闆或管理員。</p>
+    <h3>為甚麼單據自動辨識失敗？</h3>
+    <p>單據自動辨識需要先在「設定 → API 設定」新增自己的 OpenAI 相容或 Claude API。DeepSeek API 亦可使用其官方 OCR API 選項。請確認 API Key、模型名稱、Base URL 及網絡連線正常，並使用清晰的單據圖片。</p>
+    <h3>如何匯出文件或票據？</h3>
+    <p>在「文件」或「票據」分頁按右上方匯出圖示，系統會產生 Excel 檔案及 PDF 資料夾。請保留 <code>documents/</code> 資料夾與 XLSX 檔案在同一位置；Excel 或 LibreOffice Calc 可直接開啟檔案連結，Apple Numbers 不支援本機檔案連結，請手動開啟資料夾內的 PDF。</p>
+    <h3>如何刪除帳號或資料？</h3>
+    <p>你可以聯絡支援電郵，或聯絡公司管理員要求刪除帳號及相關資料。</p>
+  </section>
+
+  <section class="card" lang="en">
+    <h2>Need Help?</h2>
+    <p>Project Craft is a multi-company project management app for managing companies, projects, quotations, invoices, and receipts. If you have a problem, found a bug, or have a feature request, please contact us by email.</p>
+    <p><strong>Support email:</strong> <a href="mailto:delphikwok@msn.com">delphikwok@msn.com</a></p>
+    <h3>Frequently Asked Questions</h3>
+    <p><strong>How do I sign in?</strong> Your administrator creates an account and provides your email address. You will set your password on first sign-in. You can also request an account on the sign-in page and sign in after approval.</p>
+    <p><strong>Why can't I see some companies or documents?</strong> Project Craft manages access per company. Your account can only access companies assigned to it. Contact your company owner or administrator for access.</p>
+    <p><strong>Why did receipt recognition fail?</strong> Add your own OpenAI-compatible or Claude API in Settings → API Settings first. DeepSeek API users can also enable its official OCR API option. Check the API key, model, base URL, and network connection, and use a clear receipt image.</p>
+    <p><strong>How do I export documents or receipts?</strong> Use the export icon in the Documents or Receipts tab. Keep the <code>documents/</code> folder next to the XLSX file. Microsoft Excel and LibreOffice Calc can open file links; Apple Numbers does not support local file links, so open PDFs from the folder manually.</p>
+    <p><strong>How do I delete my account or data?</strong> Contact support or your company administrator to request deletion of your account and related data.</p>
+  </section>
+
+  <div class="divider"></div>
+  <p style="text-align:center"><a href="privacy.html">Privacy Policy / 隱私政策</a></p>
+  <footer>Project Craft by Delphi Kwok · Last updated 2026-12-27</footer>
+</main>
+</body>
+</html>
